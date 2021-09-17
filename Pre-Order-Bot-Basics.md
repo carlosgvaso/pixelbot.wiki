@@ -1,3 +1,11 @@
 # Pre-Order Bot Basics
 
+The PixelBot project is similar to other pre-order/scalper bots used to automate the purchase of event tickets and tech products that run out a brief time after sales open. For background, here are defined the different types of pre-order/scalper bots:
+
+* A **pre-bot** is a script that can be run automatically to visit multiple sites at the same time, and it is used to set up an account before the official on sale date for a popular event. Then when the tickets go on sale, the pre-bot will be ready and waiting with valid credit card information in order to get as many tickets as possible.
+* A **form-filler bot** is a script that “harvest” web pages (usually registration forms) which ask users for information such as names, addresses and credit card numbers. This data is then saved by the bot for future use, so that once the bot has been identified as a “valid” user, it will be able to proceed quickly through the checkout process without having to retype information.
+* An **auto-refresher bot** is a script that automatically call a website every few minutes in order to refresh the page and check if tickets have gone on sale.  If they do, then the script will use any credit card details previously saved by the form filler, enabling it to buy them before other users can do so. Since this method is often used in conjunction with form-fillers, it is possible for multiple purchases to be made from one bot over a period of several hours or days, depending on how frequently the website refreshes its ticket inventory.
+* An **API scraper bot** is a bot which extract data contained within an application programming interface (API). These scripts enable automated access to many different functionality features across websites and applications, and their use can allow them to carry out a variety of tasks automatically from programmatically sending messages through Facebook to checking in on Foursquare. Since they often do not need human input or interaction, API scrapers can be used to purchase goods or services automatically on websites with minimal effort.
+
+
 **WIP**
