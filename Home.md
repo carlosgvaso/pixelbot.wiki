@@ -1,6 +1,11 @@
 Welcome to the pixelbot wiki!
 
-The project was created following:
+**Authors**:
+
+* Carlos Garcia-Vaso @carlosgvaso
+* Vladimir Coxal @vladtastic
+
+The project was created using following:
 
 * [Packaging Python projects](https://packaging.python.org/tutorials/packaging-projects/)
 * [Packaging and distributing projects](https://packaging.python.org/guides/distributing-packages-using-setuptools/)
