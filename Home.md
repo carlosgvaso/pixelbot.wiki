@@ -2,8 +2,8 @@ Welcome to the pixelbot wiki!
 
 **Authors**:
 
-* Carlos Garcia-Vaso @carlosgvaso
-* Vladimir Coxal @vladtastic
+* Carlos Garcia-Vaso [@carlosgvaso](https://github.com/carlosgvaso)
+* Vladimir Coxal [@vladtastic](https://github.com/vladtastic)
 
 The project was created using following:
 
